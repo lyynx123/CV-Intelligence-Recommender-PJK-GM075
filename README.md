@@ -17,6 +17,10 @@ pinned: false
 <h1 align="center">🎯 CV-Intelligence Recommender</h1>
 
 <p align="center">
+  🚀 <strong>Live Demo (Hugging Face Spaces):</strong> <a href="https://muzafin-cv-intelligence-recommender.hf.space">Buka Demo</a>
+</p>
+
+<p align="center">
   <strong>Sistem Rekomendasi Pekerjaan Berbasis AI — Cukup Upload CV, Dapatkan Karir Impianmu!</strong>
 </p>
 
